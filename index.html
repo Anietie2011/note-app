@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="note.css">
+  <script src="note.js" defer></script>
+  <title>Quick Note</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Quick Note</h1>
+      <button id="create-note" onclick="openModal();">Create Note</button>
+      <div class="change-theme" onclick="changeToDark()">🌙</div>
+    </header>    
+    <main id="note-area"  onclick="closeModalOnBodyClick();">
+      <!-- <div class="no-note">
+        <h2>No Note Yet</h2>
+        <p>Create your first note</p>
+        <button class="add-note" onclick="openModal();">+ Add your first Note</button>
+      </div> -->
+      <!-- <div class="note-container">
+        <h3>20 / 20 / 2024</h3>
+        <h2  class="note-heading">Our New Note</h2>
+        <p class="main-note">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa omnis nobis exercitationem possimus, cum deleniti, alias voluptatem eos repellendus explicabo obcaecati? Accusantium saepe ullam atque laboriosam, eligendi ex qui nesciunt.</p>
+      </div> -->      
+      
+    </main>
+  </div>
+      <dialog class="modal-container">
+      <form id="form">
+        <h1 class="form-heading">Add New Note</h1>
+        <button class="modal" type="button" onclick="closeModal()">x</button>
+        <label for="date-input">Date</label>
+        <input type="date" id="date-input">
+        <label for="heading-input">Title</label>
+        <input type="text" id="heading-input" name="heading-input" placeholder="heading goes here........." autocomplete="off" required>
+        <label for="main-text">Content</label>
+        <textarea name="main-text" id="main-text" placeholder="text goes here......." autocomplete="off" required></textarea>
+         <button type="button" class="cut" onclick="closeModal()">cancel</button>
+         <button type="submit" id="submit">Add Note</button>
+      </form>
+    </dialog>
+</body>
+</html>
